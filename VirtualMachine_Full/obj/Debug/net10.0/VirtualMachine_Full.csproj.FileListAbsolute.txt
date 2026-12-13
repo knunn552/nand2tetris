@@ -1,0 +1,15 @@
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\bin\Debug\net10.0\VirtualMachine_Full.exe
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\bin\Debug\net10.0\VirtualMachine_Full.deps.json
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\bin\Debug\net10.0\VirtualMachine_Full.runtimeconfig.json
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\bin\Debug\net10.0\VirtualMachine_Full.dll
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\bin\Debug\net10.0\VirtualMachine_Full.pdb
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.GeneratedMSBuildEditorConfig.editorconfig
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.AssemblyInfoInputs.cache
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.AssemblyInfo.cs
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.csproj.CoreCompileInputs.cache
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.dll
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\refint\VirtualMachine_Full.dll
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.pdb
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualMachine_Full.genruntimeconfig.cache
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\ref\VirtualMachine_Full.dll
+C:\Misc\VirtualMachine_Final\VirtualMachine_Full\obj\Debug\net10.0\VirtualM.5FA37318.Up2Date
