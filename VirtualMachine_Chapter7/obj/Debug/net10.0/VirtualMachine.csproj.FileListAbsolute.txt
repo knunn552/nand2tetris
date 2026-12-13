@@ -1,0 +1,15 @@
+C:\Misc\VirtualMachine\bin\Debug\net10.0\VirtualMachine.exe
+C:\Misc\VirtualMachine\bin\Debug\net10.0\VirtualMachine.deps.json
+C:\Misc\VirtualMachine\bin\Debug\net10.0\VirtualMachine.runtimeconfig.json
+C:\Misc\VirtualMachine\bin\Debug\net10.0\VirtualMachine.dll
+C:\Misc\VirtualMachine\bin\Debug\net10.0\VirtualMachine.pdb
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.AssemblyInfoInputs.cache
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.AssemblyInfo.cs
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.csproj.CoreCompileInputs.cache
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.dll
+C:\Misc\VirtualMachine\obj\Debug\net10.0\refint\VirtualMachine.dll
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.pdb
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualMachine.genruntimeconfig.cache
+C:\Misc\VirtualMachine\obj\Debug\net10.0\ref\VirtualMachine.dll
+C:\Misc\VirtualMachine\obj\Debug\net10.0\VirtualM.BA48E985.Up2Date
